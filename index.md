@@ -1,6 +1,6 @@
 # Insusty Privacy Coach privacy policy
 
-**Effective date:** 14 December 2026. This policy covers version 0.1.0 of the Insusty Privacy Coach Chrome extension ("Privacy Coach", "the extension"). [Version française](fr/).
+**Effective date:** 14 December 2026. This policy covers version 0.2.0 of the Insusty Privacy Coach Chrome extension ("Privacy Coach", "the extension"). [Version française](fr/).
 
 Hey, I'm Poka! My job is to catch secrets and personal data before they reach an AI chat. I do that work inside your browser: Insusty has no server for me to send your prompts to, and we don't want them. This page says what I read, what I keep on your device, and the few cases where something leaves it.
 
