@@ -4,7 +4,7 @@ title: Politique de confidentialité d’Insusty Privacy Coach
 ---
 # Politique de confidentialité d’Insusty Privacy Coach
 
-**Date d’entrée en vigueur :** 14 décembre 2026. Cette politique s’applique à la version 0.1.0 de l’extension Chrome Insusty Privacy Coach (« Privacy Coach », « l’extension »). [English version](../).
+**Date d’entrée en vigueur :** 14 décembre 2026. Cette politique s’applique à la version 0.2.0 de l’extension Chrome Insusty Privacy Coach (« Privacy Coach », « l’extension »). [English version](../).
 
 Coucou, moi c’est Poka ! Mon travail, c’est d’attraper les secrets et les données personnelles avant qu’ils n’arrivent dans un chat d’IA. Je fais ce travail dans votre navigateur : Insusty n’a aucun serveur où j’enverrais vos prompts, et nous n’en voulons pas. Cette page dit ce que je lis, ce que je garde sur votre appareil, et les rares cas où quelque chose en sort.
 
